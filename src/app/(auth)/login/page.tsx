@@ -79,9 +79,17 @@ const Login = () => {
           />
         </div>
         <div className="mb-4">
-          <label className="block text-gray-700" htmlFor="password">
-            Password
-          </label>
+          <div className="flex justify-between items-center">
+            <label className="block text-gray-700" htmlFor="password">
+              Password
+            </label>
+            <a
+              href="/forgot-password"
+              className="text-sm text-blue-500 hover:underline"
+            >
+              Forgot password?
+            </a>
+          </div>
           <input
             type="password"
             id="password"
